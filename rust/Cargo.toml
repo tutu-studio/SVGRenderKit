@@ -1,0 +1,21 @@
+[package]
+name = "svg_render_core"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Thin C-ABI static library bridging resvg to Apple platforms for SVGRenderKit."
+
+[lib]
+name = "svg_render_core"
+crate-type = ["staticlib"]
+
+[dependencies]
+resvg = { version = "0.51.0", default-features = false, features = ["text", "system-fonts", "memmap-fonts", "raster-images", "svgz"] }
+
+[patch.crates-io]
+usvg = { path = "vendor/usvg" }
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1

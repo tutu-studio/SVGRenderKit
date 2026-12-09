@@ -1,0 +1,4 @@
+module CSvgRenderCore {
+    header "svg_render_core.h"
+    export *
+}

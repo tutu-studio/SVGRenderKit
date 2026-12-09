@@ -1,0 +1,10 @@
+.DS_Store
+/.build
+/.swiftpm
+/Packages
+xcuserdata/
+DerivedData/
+.swiftpm/xcode/xcuserdata/
+/rust/target
+/Artifacts
+/Scratch
